@@ -100,6 +100,14 @@ console.log(parsed);
 
 - **[`docs/error-codes-reference.md`](./docs/error-codes-reference.md)** — Deep technical breakdown of TiviMate (`401`, `403`, `404`, `456`, `458`, `ParserException`, `HttpDataSourceException`), IPTV Smarters Pro (`Authorization Failed`), IBO Player / IBO Pro (`Playlist Empty`), and XMLTV EPG failure modes.
 - **[`docs/eu-isp-buffering-checklist.md`](./docs/eu-isp-buffering-checklist.md)** — Engineering checklist for European residential broadband networks (MEO/NOS/Vodafone PT, Movistar/DIGI ES, Orange/Free/SFR FR, Ziggo/KPN/Odido NL, Telekom/Vodafone DE): Wi-Fi 5 GHz vs 2.4 GHz, Ethernet, IPv6 / DS-Lite, DNS (`1.1.1.1` / `8.8.8.8`), Hardware Decoding, and HLS vs MPEG-TS.
+- **Browser-Local M3U Inspector & Smart TV RAM Slimmer:** [cosystream.eu/m3u-playlist-checker](https://www.cosystream.eu/m3u-playlist-checker?utm_source=github&utm_medium=readme&utm_campaign=eu-iptv-setup-tools) — strip oversized 80,000-line playlists by country locally in your browser so Samsung, LG, Hisense & Philips Smart TVs never crash.
+
+## 2-Minute Narrated Video Walkthroughs (`@CosyStreamGuides`)
+
+- **Firestick Downloader Codes 2026/2027 + Vega OS Warning:** https://youtu.be/W0_LkD1nI_A
+- **Fix TiviMate Error 403, 458, 401 & Smarters Authorization Failed:** https://youtu.be/D3Yl70Pep34
+- **IBO Pro Player (`iboproapp.com`) vs IBO Player (`iboiptv.com`) on Samsung, LG & Hisense:** https://youtu.be/35nS7BLaU4c
+- **Apple TV 4K UHF Setup + True 50fps Live Sports Settings:** https://youtu.be/A1e_XO3PIIo
 
 ---
 
