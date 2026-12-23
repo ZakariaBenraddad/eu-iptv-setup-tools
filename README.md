@@ -15,6 +15,8 @@ A **100% open-source, dual-use utility toolkit and technical documentation repos
 Prefer a web UI with zero installation? Use the free browser editions maintained by CosyStream:
 
 - **M3U ↔ Xtream Codes Converter & Linter:** [cosystream.eu/iptv-xtream-codes-m3u-guide](https://www.cosystream.eu/iptv-xtream-codes-m3u-guide?utm_source=github&utm_medium=readme&utm_campaign=eu-iptv-setup-tools)
+- **Browser-Local M3U Inspector & Smart TV RAM Slimmer:** [cosystream.eu/m3u-playlist-checker](https://www.cosystream.eu/m3u-playlist-checker?utm_source=github&utm_medium=readme&utm_campaign=eu-iptv-setup-tools)
+- **Independent 6-Point European Testing Checklist:** [cosystream.eu/iptv-buyer-checklist](https://www.cosystream.eu/iptv-buyer-checklist?utm_source=github&utm_medium=readme&utm_campaign=eu-iptv-setup-tools)
 - **Live Verified Downloader Codes Hub:** [cosystream.eu/downloader-codes-iptv](https://www.cosystream.eu/downloader-codes-iptv?utm_source=github&utm_medium=readme&utm_campaign=eu-iptv-setup-tools)
 - **Interactive IPTV Error-Code Decoder:** [cosystream.eu/iptv-error-codes](https://www.cosystream.eu/iptv-error-codes?utm_source=github&utm_medium=readme&utm_campaign=eu-iptv-setup-tools)
 - **60-Second Buffering Diagnostic:** [cosystream.eu/fix-iptv-buffering](https://www.cosystream.eu/fix-iptv-buffering?utm_source=github&utm_medium=readme&utm_campaign=eu-iptv-setup-tools)
@@ -100,7 +102,7 @@ console.log(parsed);
 
 - **[`docs/error-codes-reference.md`](./docs/error-codes-reference.md)** — Deep technical breakdown of TiviMate (`401`, `403`, `404`, `456`, `458`, `ParserException`, `HttpDataSourceException`), IPTV Smarters Pro (`Authorization Failed`), IBO Player / IBO Pro (`Playlist Empty`), and XMLTV EPG failure modes.
 - **[`docs/eu-isp-buffering-checklist.md`](./docs/eu-isp-buffering-checklist.md)** — Engineering checklist for European residential broadband networks (MEO/NOS/Vodafone PT, Movistar/DIGI ES, Orange/Free/SFR FR, Ziggo/KPN/Odido NL, Telekom/Vodafone DE): Wi-Fi 5 GHz vs 2.4 GHz, Ethernet, IPv6 / DS-Lite, DNS (`1.1.1.1` / `8.8.8.8`), Hardware Decoding, and HLS vs MPEG-TS.
-- **Browser-Local M3U Inspector & Smart TV RAM Slimmer:** [cosystream.eu/m3u-playlist-checker](https://www.cosystream.eu/m3u-playlist-checker?utm_source=github&utm_medium=readme&utm_campaign=eu-iptv-setup-tools) — strip oversized 80,000-line playlists by country locally in your browser so Samsung, LG, Hisense & Philips Smart TVs never crash.
+- **[`docs/buyer-testing-checklist.md`](./docs/buyer-testing-checklist.md)** — Independent 6-point technical evaluation protocol for testing European IPTV players and setups during a 24-hour window: 50fps peak-hour stress testing, ISP vs upstream hotspot isolation, XMLTV EPG latency/timezone verification, Smart TV M3U RAM budgets, and player security hygiene.
 
 ## 2-Minute Narrated Video Walkthroughs (`@CosyStreamGuides`)
 
