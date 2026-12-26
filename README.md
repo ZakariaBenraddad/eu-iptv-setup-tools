@@ -60,49 +60,63 @@ Need step-by-step remote instructions per device? See the [Device Setup Guides](
 
 ---
 
-## CLI: `M3U ↔ Xtream Codes` Converter & Linter
+## CLI Utilities (Zero-Dependency Node.js 18+ ESM)
 
-Zero-dependency Node.js ESM utility ([`tools/m3u-to-xtream.mjs`](./tools/m3u-to-xtream.mjs)) that converts Xtream-backed M3U URLs (`get.php?username=...&password=...`) into structured Xtream Codes credentials (plus auto-derived `xmltv.php` EPG URL), rebuilds M3U links from Xtream fields, and lints common copy-paste mistakes.
+### 1. `M3U ↔ Xtream Codes` Converter & Linter ([`tools/m3u-to-xtream.mjs`](./tools/m3u-to-xtream.mjs))
 
-### Parse M3U → Xtream Codes (+ Lint Warnings)
+Converts Xtream-backed M3U URLs (`get.php?username=...&password=...`) into structured Xtream Codes credentials (plus auto-derived `xmltv.php` EPG URL), rebuilds M3U links from Xtream fields, and lints common copy-paste mistakes.
+
 ```bash
+# Parse M3U → Xtream Codes (+ Lint Warnings)
 node tools/m3u-to-xtream.mjs "http://portal.example.com:8080/get.php?username=demo_user&password=demo_pass&type=m3u_plus&output=ts"
-```
 
-### JSON Output (for scripts & automation)
-```bash
-node tools/m3u-to-xtream.mjs --json "http://portal.example.com:8080/get.php?username=demo_user&password=demo_pass&type=m3u_plus&output=m3u8"
-```
-
-### Build Xtream Codes → M3U + XMLTV EPG URL
-```bash
+# Build Xtream Codes → M3U + XMLTV EPG URL
 node tools/m3u-to-xtream.mjs --to-m3u --server "http://portal.example.com:8080" --user "demo_user" --pass "demo_pass" --output m3u8
 ```
 
-### Programmatic ESM Usage
-```js
-import { convertM3uToXtream, convertXtreamToM3u, lintXtreamConfig } from './tools/m3u-to-xtream.mjs';
+### 2. M3U Inspector & Smart TV RAM Slimmer ([`tools/m3u-slimmer.mjs`](./tools/m3u-slimmer.mjs))
 
-const parsed = convertM3uToXtream('http://portal.example.com:8080/get.php?username=alice&password=secret&type=m3u_plus&output=ts');
-console.log(parsed);
-// {
-//   serverUrl: 'http://portal.example.com:8080',
-//   username: 'alice',
-//   password: 'secret',
-//   epgUrl: 'http://portal.example.com:8080/xmltv.php?username=alice&password=secret',
-//   type: 'm3u_plus',
-//   output: 'ts',
-//   warnings: []
-// }
+Inspects local `.m3u` / `.m3u8` files, estimates Smart TV parser memory footprint (Samsung Tizen, LG webOS, Hisense VIDAA, Philips Titan OS), and trims unused country/VOD groups locally so built-in Smart TVs never crash or show `Playlist Empty`.
+
+```bash
+# Inspect channel/VOD counts, categories & Smart TV RAM risk
+node tools/m3u-slimmer.mjs playlist.m3u
+
+# Keep only selected European/Sports groups & save a lightweight Smart TV playlist
+node tools/m3u-slimmer.mjs playlist.m3u --keep "UK,PT,FR,SPORTS" --no-vod --out slim-tv.m3u
+```
+
+### 3. IPTV Player Error-Code CLI Decoder ([`tools/error-lookup.mjs`](./tools/error-lookup.mjs))
+
+Instant terminal lookup for TiviMate (`401`, `403`, `404`, `456`, `458`, `ParserException`, `HttpDataSourceException`), IPTV Smarters Pro (`Authorization Failed`), IBO Pro (`Playlist Empty`), and EPG errors.
+
+```bash
+node tools/error-lookup.mjs 403
+node tools/error-lookup.mjs "playlist empty"
+node tools/error-lookup.mjs --list
 ```
 
 ---
 
-## Technical Documentation Included
+## Technical Documentation & Localized European Guides
 
+### Core Engineering References (English)
 - **[`docs/error-codes-reference.md`](./docs/error-codes-reference.md)** — Deep technical breakdown of TiviMate (`401`, `403`, `404`, `456`, `458`, `ParserException`, `HttpDataSourceException`), IPTV Smarters Pro (`Authorization Failed`), IBO Player / IBO Pro (`Playlist Empty`), and XMLTV EPG failure modes.
-- **[`docs/eu-isp-buffering-checklist.md`](./docs/eu-isp-buffering-checklist.md)** — Engineering checklist for European residential broadband networks (MEO/NOS/Vodafone PT, Movistar/DIGI ES, Orange/Free/SFR FR, Ziggo/KPN/Odido NL, Telekom/Vodafone DE): Wi-Fi 5 GHz vs 2.4 GHz, Ethernet, IPv6 / DS-Lite, DNS (`1.1.1.1` / `8.8.8.8`), Hardware Decoding, and HLS vs MPEG-TS.
-- **[`docs/buyer-testing-checklist.md`](./docs/buyer-testing-checklist.md)** — Independent 6-point technical evaluation protocol for testing European IPTV players and setups during a 24-hour window: 50fps peak-hour stress testing, ISP vs upstream hotspot isolation, XMLTV EPG latency/timezone verification, Smart TV M3U RAM budgets, and player security hygiene.
+- **[`docs/eu-isp-buffering-checklist.md`](./docs/eu-isp-buffering-checklist.md)** — Engineering checklist for European residential broadband networks (MEO/NOS/Vodafone PT, Movistar/DIGI ES, Orange/Free/SFR FR, Ziggo/KPN/Odido NL, Telekom/Vodafone DE).
+- **[`docs/smart-tv-ibo-pro-vs-ibo-player.md`](./docs/smart-tv-ibo-pro-vs-ibo-player.md)** — Exact fix for `Playlist Empty` (`iboproapp.com` vs `iboiptv.com`) and Smart TV RAM limits on Samsung Tizen, LG webOS, Hisense VIDAA & Philips Titan OS.
+- **[`docs/apple-tv-4k-uhf-50fps-guide.md`](./docs/apple-tv-4k-uhf-50fps-guide.md)** — Native 50fps European football setup on Apple TV 4K with UHF, Match Frame Rate, and iCloud Sync.
+- **[`docs/buyer-testing-checklist.md`](./docs/buyer-testing-checklist.md)** — Independent 6-point technical evaluation protocol for testing European setups during peak match hours.
+
+### Localized European Guides (6 Languages)
+- **Português (PT — MEO / NOS / Vodafone PT / DIGI):** [`docs/pt/guia-smart-tv-firestick-portugal.md`](./docs/pt/guia-smart-tv-firestick-portugal.md)
+- **Français (FR / BE / CH — Orange / Free / SFR):** [`docs/fr/guide-smart-tv-firestick-france.md`](./docs/fr/guide-smart-tv-firestick-france.md)
+- **Español (ES — Movistar / DIGI / Orange):** [`docs/es/guia-smart-tv-firestick-espana.md`](./docs/es/guia-smart-tv-firestick-espana.md)
+- **Deutsch (DE / AT / CH — Telekom / Vodafone DS-Lite):** [`docs/de/smart-tv-firestick-anleitung-deutschland.md`](./docs/de/smart-tv-firestick-anleitung-deutschland.md)
+- **Nederlands (NL / BE — Ziggo / KPN / Odido):** [`docs/nl/smart-tv-firestick-handleiding-nederland.md`](./docs/nl/smart-tv-firestick-handleiding-nederland.md)
+- **Italiano (IT / CH — TIM / Fastweb / Vodafone IT):** [`docs/it/guida-smart-tv-firestick-italia.md`](./docs/it/guida-smart-tv-firestick-italia.md)
+
+### Printable 4-Page A4 PDF Cheat Sheets (6 Languages)
+Download the latest localized 4-page A4 setup cheat sheets (EN, PT, FR, NL, DE, ES) directly from the **[Releases Page](https://github.com/ZakariaBenraddad/eu-iptv-setup-tools/releases)** (`v2026.12`).
 
 ## 2-Minute Narrated Video Walkthroughs (`@CosyStreamGuides`)
 
