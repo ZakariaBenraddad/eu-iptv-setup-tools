@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zakariabenraddad.github.io/eu-iptv-setup-tools/sitemap.xml
