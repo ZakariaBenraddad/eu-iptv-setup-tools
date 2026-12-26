@@ -126,10 +126,16 @@ Download the latest localized 4-page A4 setup cheat sheets (EN, PT, FR, NL, DE, 
 - **IBO Pro Player (`iboproapp.com`) vs IBO Player (`iboiptv.com`) on Samsung, LG & Hisense:** https://youtu.be/35nS7BLaU4c
 - **Apple TV 4K UHF Setup + True 50fps Live Sports Settings:** https://youtu.be/A1e_XO3PIIo
 
-## Localized Quick-Reference Gists (6 European Languages)
+## Localized Quick-Reference Gists & Live Docs Site
 
-- **English (EN):** https://gist.github.com/ZakariaBenraddad/350ee450e470943e54c032312e16dcb5
-- **Português (PT — MEO/NOS/Vodafone):** https://gist.github.com/ZakariaBenraddad/87f502f31ad12a2a6206d142569c8d4d
+- **Live GitHub Pages Documentation Site:** https://zakariabenraddad.github.io/eu-iptv-setup-tools/
+- **Release `v2026.12` (6-Language Printable A4 PDF Cheat Sheets):** https://github.com/ZakariaBenraddad/eu-iptv-setup-tools/releases/tag/v2026.12
+- **English (EN) Downloader Codes:** https://gist.github.com/ZakariaBenraddad/350ee450e470943e54c032312e16dcb5
+- **TiviMate Error 403 / 458 / 401 & Smarters Fix Reference:** https://gist.github.com/ZakariaBenraddad/5ec76e23051a66f1e50e524bca4d9d34
+- **IBO Pro (`iboproapp.com`) vs IBO Player (`iboiptv.com`) Smart TV Fix:** https://gist.github.com/ZakariaBenraddad/fd621dd2ec58598c0bf081287d53c09e
+- **Apple TV 4K UHF 50fps European Sports Setup:** https://gist.github.com/ZakariaBenraddad/a97fd7a2521aa6c99b59cc9b4262819b
+- **Português (PT — MEO/NOS/Vodafone Codes):** https://gist.github.com/ZakariaBenraddad/87f502f31ad12a2a6206d142569c8d4d
+- **Português (PT — Guia Completo Smart TV & Anti-Buffering):** https://gist.github.com/ZakariaBenraddad/5afdd3ddbf541474b46fb369f17ec4bf
 - **Français (FR — Orange/Free/SFR):** https://gist.github.com/ZakariaBenraddad/0dc10bebec11893a74ef212ee2a215a9
 - **Deutsch (DE — Telekom/Vodafone DS-Lite):** https://gist.github.com/ZakariaBenraddad/018253ddadff74e664f14d2afe2a0dbc
 - **Nederlands (NL — Ziggo/KPN/Odido):** https://gist.github.com/ZakariaBenraddad/c12cd0512d791fcd53b053f980d19900
