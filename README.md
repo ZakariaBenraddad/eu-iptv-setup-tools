@@ -116,6 +116,11 @@ node tools/error-lookup.mjs --list
 - **Italiano (IT / CH — TIM / Fastweb / Vodafone IT):** [`docs/it/guida-smart-tv-firestick-italia.md`](./docs/it/guida-smart-tv-firestick-italia.md) · [IPTV Italia 2027](https://www.cosystream.eu/it/iptv-italy?utm_source=github&utm_medium=readme&utm_campaign=country-2027)
 - **English (UK / IE / Nordics — BT / Sky / Virgin / Eir):** [IPTV United Kingdom 2027](https://www.cosystream.eu/iptv-united-kingdom?utm_source=github&utm_medium=readme&utm_campaign=country-2027) · [IPTV Ireland 2027](https://www.cosystream.eu/iptv-ireland?utm_source=github&utm_medium=readme&utm_campaign=country-2027)
 
+### North America Technical Guides (USA & Canada — 2027)
+- **United States (EN — Xfinity / Spectrum / AT&T / Walmart Onn 4K Pro & Firestick):** [`docs/na/iptv-usa-2027-xfinity-spectrum-onn-4k-firestick.md`](./docs/na/iptv-usa-2027-xfinity-spectrum-onn-4k-firestick.md) · [Best IPTV USA 2027](https://www.cosystream.eu/iptv-united-states?utm_source=github&utm_medium=readme&utm_campaign=na-2027) · [IPTV Estados Unidos (PT)](https://www.cosystream.eu/pt/iptv-united-states?utm_source=github&utm_medium=readme&utm_campaign=na-2027)
+- **Estados Unidos (ES — Liga MX / Univision / TUDN / Xfinity & Spectrum):** [`docs/es/iptv-estados-unidos-2027-xfinity-att-liga-mx-nfl.md`](./docs/es/iptv-estados-unidos-2027-xfinity-att-liga-mx-nfl.md) · [Mejor IPTV Estados Unidos 2027](https://www.cosystream.eu/es/iptv-united-states?utm_source=github&utm_medium=readme&utm_campaign=na-2027)
+- **Canada & Québec (FR / EN — Bell Fibe / Vidéotron / Rogers / LNH & RDS):** [`docs/fr/iptv-canada-quebec-2027-bell-videotron-rogers.md`](./docs/fr/iptv-canada-quebec-2027-bell-videotron-rogers.md) · [Best IPTV Canada 2027](https://www.cosystream.eu/iptv-canada?utm_source=github&utm_medium=readme&utm_campaign=na-2027) · [Meilleur IPTV Canada & Québec 2027](https://www.cosystream.eu/fr/iptv-canada?utm_source=github&utm_medium=readme&utm_campaign=na-2027) · [IPTV Canadá (PT)](https://www.cosystream.eu/pt/iptv-canada?utm_source=github&utm_medium=readme&utm_campaign=na-2027)
+
 ### Printable 4-Page A4 PDF Cheat Sheets (6 Languages)
 Download the latest localized 4-page A4 setup cheat sheets (EN, PT, FR, NL, DE, ES) directly from the **[Releases Page](https://github.com/ZakariaBenraddad/eu-iptv-setup-tools/releases)** (`v2026.12`).
 
