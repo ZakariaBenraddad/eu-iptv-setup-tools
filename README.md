@@ -16,6 +16,8 @@ Prefer a web UI with zero installation? Use the free browser editions maintained
 
 - **M3U ↔ Xtream Codes Converter & Linter:** [cosystream.eu/iptv-xtream-codes-m3u-guide](https://www.cosystream.eu/iptv-xtream-codes-m3u-guide?utm_source=github&utm_medium=readme&utm_campaign=eu-iptv-setup-tools)
 - **Browser-Local M3U Inspector & Smart TV RAM Slimmer:** [cosystream.eu/m3u-playlist-checker](https://www.cosystream.eu/m3u-playlist-checker?utm_source=github&utm_medium=readme&utm_campaign=eu-iptv-setup-tools)
+- **2027 Firestick Alternatives Hardware Finder (Vega OS & Open Google TV):** [cosystream.eu/firestick-alternatives-2027](https://www.cosystream.eu/firestick-alternatives-2027?utm_source=github&utm_medium=readme&utm_campaign=eu-iptv-setup-tools)
+- **Chrome Web Store MV3 Extension (Source Included):** [`chrome-extension/`](./chrome-extension/) — 100% local M3U validator, Smart TV RAM warning & M3U↔Xtream extractor
 - **Independent 6-Point European Testing Checklist:** [cosystream.eu/iptv-buyer-checklist](https://www.cosystream.eu/iptv-buyer-checklist?utm_source=github&utm_medium=readme&utm_campaign=eu-iptv-setup-tools)
 - **Live Verified Downloader Codes Hub:** [cosystream.eu/downloader-codes-iptv](https://www.cosystream.eu/downloader-codes-iptv?utm_source=github&utm_medium=readme&utm_campaign=eu-iptv-setup-tools)
 - **Interactive IPTV Error-Code Decoder:** [cosystream.eu/iptv-error-codes](https://www.cosystream.eu/iptv-error-codes?utm_source=github&utm_medium=readme&utm_campaign=eu-iptv-setup-tools)

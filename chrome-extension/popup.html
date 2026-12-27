@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M3U &amp; Xtream Inspector</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="hdr">
+    <div class="brand">
+      <span class="dot"></span>
+      <strong>M3U &amp; Xtream Inspector</strong>
+    </div>
+    <span class="pill">100% Local</span>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button type="button" class="tab active" data-tab="slimmer">M3U Slimmer</button>
+    <button type="button" class="tab" data-tab="xtream">M3U ↔ Xtream</button>
+    <button type="button" class="tab" data-tab="codes">2027 Codes</button>
+  </nav>
+
+  <main>
+    <!-- Tab 1: M3U Inspector & Smart TV RAM Slimmer -->
+    <section id="tab-slimmer" class="panel active">
+      <label class="dropzone" for="m3uFile">
+        <input id="m3uFile" type="file" accept=".m3u,.m3u8,text/plain" />
+        <strong>Choose a local .m3u / .m3u8 file</strong>
+        <span>Runs 100% offline in your browser — never uploaded.</span>
+      </label>
+
+      <div id="statsBox" class="stats hidden">
+        <div class="stat"><span id="stTotal">0</span><small>Entries</small></div>
+        <div class="stat"><span id="stGroups">0</span><small>Groups</small></div>
+        <div class="stat"><span id="stEpg">0%</span><small>EPG Tags</small></div>
+      </div>
+
+      <p id="ramWarn" class="warn hidden"></p>
+
+      <div id="groupArea" class="hidden">
+        <input id="groupSearch" type="search" placeholder="Filter groups (e.g. UK, PT, FR, DE, SPORTS)…" />
+        <div id="groupList" class="groups"></div>
+        <button id="downloadBtn" type="button" class="btn primary">Download Slim .m3u</button>
+      </div>
+    </section>
+
+    <!-- Tab 2: M3U URL -> Xtream Codes Parser -->
+    <section id="tab-xtream" class="panel">
+      <label class="field-lbl" for="m3uUrlInput">Paste M3U URL (get.php?username=…)</label>
+      <input id="m3uUrlInput" type="url" placeholder="http://host:port/get.php?username=USER&password=PASS&type=m3u_plus" />
+      <button id="parseBtn" type="button" class="btn primary">Extract Xtream Codes</button>
+      <div id="xtreamOut" class="kv hidden">
+        <div><span>Server URL</span><code id="outHost"></code></div>
+        <div><span>Username</span><code id="outUser"></code></div>
+        <div><span>Password</span><code id="outPass"></code></div>
+      </div>
+      <p id="xtreamErr" class="err hidden"></p>
+    </section>
+
+    <!-- Tab 3: Verified 2027 AFTVnews Downloader Shortcodes -->
+    <section id="tab-codes" class="panel">
+      <ul class="code-list">
+        <li><span>TiviMate IPTV Player</span><button type="button" class="copy-code" data-code="272483">272483</button></li>
+        <li><span>IPTV Smarters Pro</span><button type="button" class="copy-code" data-code="6468112">6468112</button></li>
+        <li><span>IBO Pro Player (iboproapp.com)</span><button type="button" class="copy-code" data-code="481220">481220</button></li>
+        <li><span>Sparkle TV</span><button type="button" class="copy-code" data-code="7090558">7090558</button></li>
+        <li><span>XCIPTV Player</span><button type="button" class="copy-code" data-code="7628011">7628011</button></li>
+        <li><span>Televizo</span><button type="button" class="copy-code" data-code="474318">474318</button></li>
+        <li><span>TROYPOINT Toolbox</span><button type="button" class="copy-code" data-code="250931">250931</button></li>
+      </ul>
+      <p class="hint">Click any code to copy. Fire TV 4K Select (Vega OS) blocks APKs — see certified Google TV alternatives below.</p>
+    </section>
+  </main>
+
+  <footer class="ftr">
+    <a href="https://www.cosystream.eu/m3u-playlist-checker?utm_source=chrome_ext&utm_medium=popup" target="_blank" rel="noopener">Full Web Tool</a>
+    <a href="https://www.cosystream.eu/iptv-error-codes?utm_source=chrome_ext&utm_medium=popup" target="_blank" rel="noopener">Error Decoder</a>
+    <a href="https://www.cosystream.eu/firestick-alternatives-2027?utm_source=chrome_ext&utm_medium=popup" target="_blank" rel="noopener">2027 Boxes</a>
+  </footer>
+  <script src="popup.js"></script>
+</body>
+</html>
