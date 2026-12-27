@@ -101,6 +101,7 @@ node tools/error-lookup.mjs --list
 ## Technical Documentation & Localized European Guides
 
 ### Core Engineering References (English)
+- **[`docs/tivimate-6-uhf-apple-tv-dec-2026-fixes.md`](./docs/tivimate-6-uhf-apple-tv-dec-2026-fixes.md)** — Late-2026 / 2027 fixes for **TiviMate 6.0 Onn 4K wake pause**, **Apple TV 4K UHF 4K audio drop & EPG `Incorrect Format`**, **LG OLED 24fps stutter**, and faster channel zapping.
 - **[`docs/error-codes-reference.md`](./docs/error-codes-reference.md)** — Deep technical breakdown of TiviMate (`401`, `403`, `404`, `456`, `458`, `ParserException`, `HttpDataSourceException`), IPTV Smarters Pro (`Authorization Failed`), IBO Player / IBO Pro (`Playlist Empty`), and XMLTV EPG failure modes.
 - **[`docs/eu-isp-buffering-checklist.md`](./docs/eu-isp-buffering-checklist.md)** — Engineering checklist for European residential broadband networks (MEO/NOS/Vodafone PT, Movistar/DIGI ES, Orange/Free/SFR FR, Ziggo/KPN/Odido NL, Telekom/Vodafone DE).
 - **[`docs/smart-tv-ibo-pro-vs-ibo-player.md`](./docs/smart-tv-ibo-pro-vs-ibo-player.md)** — Exact fix for `Playlist Empty` (`iboproapp.com` vs `iboiptv.com`) and Smart TV RAM limits on Samsung Tizen, LG webOS, Hisense VIDAA & Philips Titan OS.
