@@ -152,6 +152,7 @@ Download the latest localized 4-page A4 setup cheat sheets (EN, PT, FR, NL, DE, 
 
 ### Verified External Publications & Tool Directories (2027)
 - **CosyStream Audio Guides Podcast RSS (4 Setup Episodes):** https://www.cosystream.eu/podcast.xml
+- **Google Sites 2027 FR/EU Hardware & Setup Hub:** https://sites.google.com/view/cosystream-guides-2027/accueil
 - **Dev.to Engineering Post #1 (Offline M3U CLI + Chrome MV3 Extension):** https://dev.to/cosystream/building-an-offline-m3u-xtream-codes-toolkit-zero-dep-node-cli-chrome-mv3-extension-24e5
 - **Dev.to Engineering Post #2 (HTTP 401/403/458, IPv6 DS-Lite & DNS Sinkholes):** https://dev.to/cosystream/debugging-http-401403458-ipv6-ds-lite-dns-sinkholes-in-smart-tv-media-players-2027-reference-5aoa
 - **Hashnode Technical Write-Up (Why 80k-Line M3U Playlists Crash Smart TVs):** https://cosystream-tools.hashnode.dev/why-80-000-line-m3u-playlists-crash-smart-tvs-and-how-we-built-a-zero-upload-browser-slimmer
