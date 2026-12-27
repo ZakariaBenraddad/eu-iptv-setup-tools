@@ -151,9 +151,12 @@ Download the latest localized 4-page A4 setup cheat sheets (EN, PT, FR, NL, DE, 
 - **Español (ES — Movistar/DIGI):** https://gist.github.com/ZakariaBenraddad/029a27bb3145ecbfa3c26a4bcfbd5ac3
 
 ### Verified External Publications & Tool Directories (2027)
-- **Dev.to Engineering Post (Offline M3U CLI + Chrome MV3 Extension):** https://dev.to/cosystream/building-an-offline-m3u-xtream-codes-toolkit-zero-dep-node-cli-chrome-mv3-extension-24e5
+- **CosyStream Audio Guides Podcast RSS (4 Setup Episodes):** https://www.cosystream.eu/podcast.xml
+- **Dev.to Engineering Post #1 (Offline M3U CLI + Chrome MV3 Extension):** https://dev.to/cosystream/building-an-offline-m3u-xtream-codes-toolkit-zero-dep-node-cli-chrome-mv3-extension-24e5
+- **Dev.to Engineering Post #2 (HTTP 401/403/458, IPv6 DS-Lite & DNS Sinkholes):** https://dev.to/cosystream/debugging-http-401403458-ipv6-ds-lite-dns-sinkholes-in-smart-tv-media-players-2027-reference-5aoa
 - **Hashnode Technical Write-Up (Why 80k-Line M3U Playlists Crash Smart TVs):** https://cosystream-tools.hashnode.dev/why-80-000-line-m3u-playlists-crash-smart-tvs-and-how-we-built-a-zero-upload-browser-slimmer
-- **Substack 2027 Smart TV & Streaming Box Checklist:** https://cosystream.substack.com/p/2027-smart-tv-and-streaming-box-checklist
+- **Substack Post #1 (2027 Smart TV & Streaming Box Checklist):** https://cosystream.substack.com/p/2027-smart-tv-and-streaming-box-checklist
+- **Substack Post #2 (2027 Cord-Cutter Verification Checklist):** https://cosystream.substack.com/p/the-2027-cord-cutter-verification
 - **Medium 2027 Firestick Alternatives & Vega OS Guide:** https://medium.com/@cosystream2026/best-firestick-alternatives-in-2027-surviving-amazon-vega-os-smart-tv-ram-limits-b4e63f684bdf
 - **SaaSHub Listing (CosyStream M3U Playlist Checker):** https://www.saashub.com/cosystream-m3u-playlist-checker
 
